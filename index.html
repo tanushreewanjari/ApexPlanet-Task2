@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TaskFlow Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>TaskFlow Pro 🚀</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#todo">To-Do</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section id="about">
+
+<h1>TaskFlow Pro</h1>
+
+<p class="hero-text">
+TaskFlow Pro is a responsive productivity dashboard
+developed using HTML, CSS and JavaScript.
+It helps users manage daily tasks efficiently
+and communicate through a validated contact form.
+</p>
+
+<div class="features">
+
+<div class="card">
+<h3>📋 Task Manager</h3>
+<p>Add and delete daily tasks dynamically.</p>
+</div>
+
+<div class="card">
+<h3>✅ Form Validation</h3>
+<p>Validates user input using JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>📱 Responsive Design</h3>
+<p>Works on Desktop, Tablet and Mobile.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="todo">
+
+<h2>To-Do List</h2>
+
+<h3>
+Total Tasks :
+<span id="taskCount">0</span>
+</h3>
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter a task">
+
+<button onclick="addTask()">
+➕ Add Task
+</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Form</h2>
+
+<form id="contactForm" novalidate>
+
+<input
+type="text"
+id="name"
+placeholder="Enter Name">
+
+<input
+type="email"
+id="email"
+placeholder="Enter Email">
+
+<textarea
+id="message"
+placeholder="Enter Message"></textarea>
+
+<button type="submit">
+Submit
+</button>
+
+</form>
+
+<p id="error"></p>
+
+</section>
+
+<footer>
+
+<p>
+TaskFlow Pro © 2026
+</p>
+
+<p>
+Built by Tanushree Wanjari
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
